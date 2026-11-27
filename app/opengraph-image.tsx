@@ -14,9 +14,9 @@ export default function OgImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          background: "#2a2320",
+          background: "#14284b",
           padding: 80,
-          color: "#fbf7f0",
+          color: "#f7f4ee",
           fontFamily: "Georgia, serif",
         }}
       >
@@ -26,7 +26,8 @@ export default function OgImage() {
               width: 56,
               height: 56,
               borderRadius: 12,
-              background: "#7a1f2b",
+              background: "#c9a25e",
+              color: "#14284b",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
